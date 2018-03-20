@@ -11,6 +11,7 @@ Thông thường khi dùng với nhu cầu của gia đình, thì máy rửa xe 
 * Làm đồ để trẻ con vui chơi
 ## 2. Vậy thì theo nhu cầu của bạn, bạn nên chọn loại máy nào?
 Xem thêm: [Những loại máy rửa xe phổ biến hiện nay](https://github.com/toidangsong123/may-bom-rua/wiki/Nh%E1%BB%AFng-d%C3%B2ng-m%C3%A1y-r%E1%BB%ADa-xe-ph%E1%BB%95-bi%E1%BA%BFn-hi%E1%BB%87n-nay)
+
 Mặc dù có nhiều loại như vậy nhưng nếu bạn dùng với nhu cầu gia đình thì loại máy rửa xe chuyên dụng mini dành cho gia đình sẽ là loại phù hợp nhất, chúng ta sẽ cùng tìm hiểu về nó ngay sau đây:
 ### Máy phun xịt rửa xe chuyên dụng
 ![mua máy rửa xe gia đình nào cho tốt](https://thichdiy.com/wp-content/uploads/2017/06/1474529498683_4779738.jpg)
