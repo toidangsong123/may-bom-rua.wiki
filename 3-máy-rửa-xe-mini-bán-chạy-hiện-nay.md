@@ -1,4 +1,4 @@
-Ngày xưa thì nhà nào cũng phải có cho mình con trâu. Con trâu là đầu cơ nghiệp nhưng ngày nay thì có khó mấy cũng phải có cho mình chiếc xe. Chẳng biết là xe gì, xe đạp, xe máy ô tô thì cũng phải có một cái, không thì cũng phải kiếm cho mình một cái xe bus. Đó cũng là xe rồi. Nhưng đi kèm với xe thì có nhiều vấn đề khá nhức nhối như tiền xăng, tiền bảo dưỡng, sửa chữa, thay thế linh kiện, trang trí làm đẹp. Đặc biệt chính là rửa xe! Mình thì rất thích rửa xe tại nhà, vừa tiện, vừa nhanh gọn lại chẳng tốn kém mấy. Cứ nghĩ mỗi lần rửa xe tốn 25k thì lại xót. Chính vì thế mình đã quyết định mua cho mình một chiếc máy rửa xe mini tại nhà.
+Ngày xưa thì nhà nào cũng phải có cho mình con trâu. Con trâu là đầu cơ nghiệp nhưng ngày nay thì có khó mấy cũng phải có cho mình chiếc xe. Chẳng biết là xe gì, xe đạp, xe máy ô tô thì cũng phải có một cái, không thì cũng phải kiếm cho mình một cái xe bus. Đó cũng là xe rồi. Nhưng đi kèm với xe thì có nhiều vấn đề khá nhức nhối như tiền xăng, tiền bảo dưỡng, sửa chữa, thay thế linh kiện, trang trí làm đẹp. Đặc biệt chính là rửa xe! Mình thì rất thích rửa xe tại nhà, vừa tiện, vừa nhanh gọn lại chẳng tốn kém mấy. Cứ nghĩ mỗi lần rửa xe tốn 25k thì lại xót. Chính vì thế mình đã quyết định mua cho mình một chiếc [máy rửa xe mini tại nhà](https://github.com/toidangsong123/may-bom-rua/wiki/N%C3%AAn-mua-m%C3%A1y-r%E1%BB%ADa-xe-gia-%C4%91%C3%ACnh-n%C3%A0o-cho-t%E1%BB%91t%3F).
 
 Nói đơn giản thì đó chỉ là một chiếc máy bơm được thiết kế chuyên dụng. Giúp mình có thể rửa xe một cách đơn giản. Nhanh chóng mà không tốn quá nhiều công sức. Vậy thì các bạn cũng nên sở hữu cho mình một chiếc máy rửa xe mini với nhiều lý do như:
 * Chiếc máy thiết kế nhỏ gọn, bạn có thể dễ dàng lắp đặt, rồi sử dụng hay cất trữ
@@ -6,6 +6,8 @@ Nói đơn giản thì đó chỉ là một chiếc máy bơm được thiết k
 * Đặc biệt là nó rất an toàn với người sử dụng vì được thiết kế một lớp vỏ ngoài chắc chắn, bao bọc tất cả các chi tiết ở bên trong máy
 * Ngoài việc dùng để rửa xe thì bạn có thể sử dụng máy vào những mục đích khác nhau như tưới cây, vệ sinh sàn nhà, nhiều vị trí khác nhau nữa.
 * Kiểu dáng mẫu mã thoải mái cho bạn lựa chọn
+
+Xem thêm: [Những dòng máy rửa xe phổ biến hiện nay](https://github.com/toidangsong123/may-bom-rua/wiki/Nh%E1%BB%AFng-d%C3%B2ng-m%C3%A1y-r%E1%BB%ADa-xe-ph%E1%BB%95-bi%E1%BA%BFn-hi%E1%BB%87n-nay)
 
 Sau đây thì mình xin được giới thiệu tới các bạn top 3 những chiếc máy rửa xe mini đang được ưa chuộng hiện nay, dựa trên một số tiêu chí sau:
 * Tới từ thương hiệu uy tín
@@ -34,3 +36,5 @@ Tiết kiệm điện và nước so với các máy cùng phân khúc
 
 Chiếc máy này có khả năng tùy biến rất cao. Có thể sử dụng vào rất nhiều việc như rửa xe, vệ sinh chuồng trại hay nhà cửa, tưới cây. Chiếc máy này có đặc điểm là có thể sử dụng, hoạt động trong một thời gian dài một cách bền bỉ
 Áp lực và lưu lượng của chiếc máy rất lớn. Chắc chắn bạn sẽ hài lòng với những gì mà chiếc máy mang lại
+
+Tham khảo bài đánh giá chi tiết tại link này: [https://thichdiy.com/2017/06/5-may-rua-xe-mini-tot-ban-chay-nhat.html](https://thichdiy.com/2017/06/5-may-rua-xe-mini-tot-ban-chay-nhat.html)
